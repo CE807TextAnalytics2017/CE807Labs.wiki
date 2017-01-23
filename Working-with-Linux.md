@@ -8,6 +8,7 @@ Find out which versions are available in your machine:
 Regarding Python, the laboratory machines work with v2.7, and:
 
 `Versions installed
+
 sklearn: 0.16.1 numpy: 1.11.0 scipy: 0.17.0 nltk: 3.0.5`
 
 Using the **virtual environment** command (for more information visit [this](http://askubuntu.com/questions/244641/how-to-set-up-and-use-a-virtual-python-environment-in-ubuntu) page or the [official](https://virtualenv.pypa.io/en/stable/) page) and after installing the preferred versions, one can set-up environments that use specific combinations of package versions, i.e., python v2.7, numpy 1.11.0, e.t.c., without having to compromise the ones defined by the system.
