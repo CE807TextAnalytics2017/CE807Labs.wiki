@@ -1,6 +1,6 @@
-
+New to Linux? Visit [this](https://github.com/CE807TextAnalytics2017/CE807Labs/projects/2) project for some quick Linux usage tricks, commands and keyboard shortcuts. For some convenient software regarding running specific versions of software, please visit [this](https://github.com/CE807TextAnalytics2017/CE807Labs/wiki/Working-with-Linux) page.
 ***
 ### Project/Repository mapping:
 * Laboratory 1: [project](https://github.com/CE807TextAnalytics2017/CE807Labs/projects/1), [repo](https://github.com/CE807TextAnalytics2017/CE807Labs/tree/master/Lab%201), ([discuss](https://github.com/CE807TextAnalytics2017/CE807Labs/wiki/Laboratory-1,-Preprocessing-text-with-Python))
-* Laboratory 2: [project](https://github.com/CE807TextAnalytics2017/CE807Labs/projects/2), [repo](https://github.com/CE807TextAnalytics2017/CE807Labs/tree/master/Lab%202), ([discuss](https://github.com/CE807TextAnalytics2017/CE807Labs/wiki/Laboratory-2,-Clustering))
-* Laboratory 3: [project](https://github.com/CE807TextAnalytics2017/CE807Labs/projects/3), [repo](https://github.com/CE807TextAnalytics2017/CE807Labs/tree/master/Lab%203), ([discuss](https://github.com/CE807TextAnalytics2017/CE807Labs/wiki/Laboratory-3,-Classification))
+* Laboratory 2: [project](https://github.com/CE807TextAnalytics2017/CE807Labs/projects/3), [repo](https://github.com/CE807TextAnalytics2017/CE807Labs/tree/master/Lab%203), ([discuss](https://github.com/CE807TextAnalytics2017/CE807Labs/wiki/Laboratory-2,-Clustering))
+* Laboratory 3: [project](https://github.com/CE807TextAnalytics2017/CE807Labs/projects/4), [repo](https://github.com/CE807TextAnalytics2017/CE807Labs/tree/master/Lab%204), ([discuss](https://github.com/CE807TextAnalytics2017/CE807Labs/wiki/Laboratory-3,-Classification))
