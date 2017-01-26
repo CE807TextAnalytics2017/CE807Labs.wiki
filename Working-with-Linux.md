@@ -12,7 +12,7 @@ Regarding Python, the laboratory machines work with **v2.7**, while running the 
 **_sklearn: 0.16.1 numpy: 1.11.0 scipy: 0.17.0 nltk: 3.0.5_**
 
 ###Attention###
-**Please note** that it was recently decided to shift the laboratory content towards Python3. Although this change is preferred, in order to provide equal opportunity to those without personal machines, the labs are going to follow the working configuration of the lab-machines.
+**Please note** that it was recently decided to shift the laboratory content towards Python3. Although this change is preferred, in order to provide equal opportunity to those without personal machines, the labs are going to follow the closest working configuration of the lab-machines. This is due to the lack of administrative privileges, which are required for modifying core OS content.
 
 ***
 ##Installing multiple, but only using specific versions of software##
