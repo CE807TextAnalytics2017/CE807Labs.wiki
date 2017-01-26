@@ -1,6 +1,6 @@
 #CE807 Text Analytics, Laboratory Wiki#
 
-###Attention###
+<h2 style="text-align:center">Attention</h2>
 **Please note** that it was recently decided to shift the laboratory content towards Python3. Although this change is preferred, in order to provide equal opportunity to those without personal machines, the labs are going to follow the closest working configuration of the lab-machines. This is due to the lack of administrative privileges, which are required for modifying core OS content.
 
 ***
