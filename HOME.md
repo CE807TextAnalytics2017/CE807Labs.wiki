@@ -1,5 +1,8 @@
 #CE807 Text Analytics, Laboratory Wiki#
 
+###Attention###
+**Please note** that it was recently decided to shift the laboratory content towards Python3. Although this change is preferred, in order to provide equal opportunity to those without personal machines, the labs are going to follow the closest working configuration of the lab-machines. This is due to the lack of administrative privileges, which are required for modifying core OS content.
+
 ***
 New to git? There are hundreds of tutorials including the ones published by Git, but for convenience and to get your feet wet, visit [this](https://github.com/CE807TextAnalytics2017/CE807Labs/projects/2) project which contains the basic commands to interface with the server, i.e. get and send content.
 
