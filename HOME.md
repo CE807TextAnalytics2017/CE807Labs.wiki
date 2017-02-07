@@ -12,3 +12,4 @@ New to Linux? Visit [this](https://github.com/CE807TextAnalytics2017/CE807Labs/p
 ### Project/Repository mapping:
 * Laboratory 1: [project](https://github.com/CE807TextAnalytics2017/CE807Labs/projects/3), [repo](https://github.com/CE807TextAnalytics2017/CE807Labs/tree/master/Lab%201), ([errata](https://github.com/CE807TextAnalytics2017/CE807Labs/wiki/Laboratory-1-(errata)))
 * Laboratory 2: [project](https://github.com/CE807TextAnalytics2017/CE807Labs/projects/4), [repo](https://github.com/CE807TextAnalytics2017/CE807Labs/tree/master/Lab%202), ([errata](https://github.com/CE807TextAnalytics2017/CE807Labs/wiki/Laboratory-2-(errata)))
+* Laboratory 3: [project](https://github.com/CE807TextAnalytics2017/CE807Labs/projects/6), [repo](https://github.com/CE807TextAnalytics2017/CE807Labs/tree/master/Lab%203), ([errata](https://github.com/CE807TextAnalytics2017/CE807Labs/wiki/Laboratory-3-(errata)))
