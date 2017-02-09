@@ -29,7 +29,9 @@ Run the script (**only once!**) using bash:
 `bash ce807_libs.sh`
 
 Wait for the installation to finish and remove the unnecessary install files:
+
 `rm anaconda.sh ce807_libs.sh`
 
 Log out from the server and log back in; test if the installation is successful:
+
 `ipython`
